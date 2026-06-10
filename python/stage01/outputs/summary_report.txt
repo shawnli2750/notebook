@@ -1,0 +1,12 @@
+Stage 01 Price Summary
+======================
+Symbol: DEMO
+Period: 2026-05-01 to 2026-05-28
+Start close: 101.80
+End close: 111.30
+Total return: 9.33%
+Average daily return: 0.48%
+Daily volatility: 1.26%
+Highest price: 112.00
+Lowest price: 99.50
+Average volume: 1647500
